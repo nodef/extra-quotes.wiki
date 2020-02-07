@@ -40,7 +40,7 @@ quotes.load([query], [options]);
 // query: query text, for Wikiquote
 // options:
 //  .all: load all query results (default: true)
-// return -> Promise true, when done
+// --> Promise true, when done
 ```
 <br>
 <br>
