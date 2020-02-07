@@ -1,4 +1,4 @@
-Loads quotes from Wikiquote, local (movies).
+Loads quotes from Wikiquote, or local (movies).
 
 ```javascript
 const quotes = require('extra-quotes');
