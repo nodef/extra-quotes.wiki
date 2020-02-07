@@ -1,4 +1,4 @@
-Loads quotes from Wikiquote, or local (movies).
+Deletes loaded / manually set quotes (from corpora).
 
 ```javascript
 const quotes = require('extra-quotes');
