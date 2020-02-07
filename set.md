@@ -35,9 +35,9 @@ quotes('success');
 ## reference
 
 ```javascript
-quotes.set(name, quotes);
-// name:   name of quote group (corpus)
-// quotes: array of quotes [{text, by, ref}]
+quotes.set(name, value);
+// name:  name of quote group (corpus)
+// value: array of quotes [{text, by, ref}]
 // --> quotes function
 ```
 <br>
