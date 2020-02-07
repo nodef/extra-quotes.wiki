@@ -39,7 +39,7 @@ quotes('success');
 quotes.load([query], [options]);
 // query: query text, for Wikiquote
 // options:
-//  .all: load all query results (default: true)
+// .all: load all query results (default: true)
 // --> Promise true, when done
 ```
 <br>
