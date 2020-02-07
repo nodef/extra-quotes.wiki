@@ -15,8 +15,17 @@ await quotes.load();
 quotes.corpora;
 // Map {'Mahatma Gandhi' => quotes, 'Arnold Schwarzenegger' => quotes, '' => movie quotes}
 
-quotes('fail');
-/* gets all quotes with "fail" from all loaded corpora */
+quotes('success');
+// [ { text:
+//      "Satan's successes are the greatest when he appears with the name of God on his lips.",
+//     by: 'Mahatma Gandhi',
+//     ref:
+//      `"The Inwardness of Non-Co-operation". Quoted in Freedom's Battle: Being a Comprehensive Collection of Writings and Speeches (1922), p. 144.` },
+//   { text:
+//      "Just remember, you can't climb the ladder of success with your hands in your pockets.",
+//     by: 'Arnold Schwarzenegger',
+//     ref:
+//      'Commencement Speech at University of Southern California (May 2009).' } ]
 ```
 <br>
 <br>
