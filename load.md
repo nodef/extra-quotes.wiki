@@ -26,6 +26,9 @@ quotes('success');
 //     by: 'Arnold Schwarzenegger',
 //     ref:
 //      'Commencement Speech at University of Southern California (May 2009).' } ]
+
+// NOTE: by default, quote texts longer that 160 characters are ignored.
+//       to include them, try: quotes('success', null, {filter: null});
 ```
 <br>
 <br>
