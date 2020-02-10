@@ -31,8 +31,7 @@ quotes('try');
 //     ref: null },
 //   { text: 'There’s nothing you can’t do if you try.',
 //     by: 'Dr Stone (2019)',
-//     ref: null }, ...
-// ]
+//     ref: null }, ... ]
 
 quotes('stop try');
 // [ { text: 'Stop trying to control everything and just let go! LET GO!',
@@ -41,8 +40,7 @@ quotes('stop try');
 //   { text:
 //      "When you stop trying to force the solution, it'll happen on its own.",
 //     by: 'The Flash (2012)',
-//     ref: null }, ...
-// ]
+//     ref: null }, ... ]
 
 quotes('godfather');
 // [ { text: 'Drop the gun, take the cannoli.',
@@ -51,8 +49,7 @@ quotes('godfather');
 //   { text:
 //      "A man who doesn't spend time with his family can never be a real man.",
 //     by: 'The Godfather (1972)',
-//     ref: null }, ...
-// ]
+//     ref: null }, ... ]
 
 quotes('');
 // -> all quotes
@@ -67,8 +64,7 @@ quotes('peace');
 //     ref: null },
 //   { text: 'I regard myself as a soldier, though a soldier of peace.',
 //     by: 'Mahatma Gandhi',
-//     ref: 'Speech at Victoria Hall, Geneva (10 December 1931)' }, ...
-// ]
+//     ref: 'Speech at Victoria Hall, Geneva (10 December 1931)' }, ... ]
 
 quotes('mahatma gandhi');
 // -> all Mahatma Gandhi quotes
