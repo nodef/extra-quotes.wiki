@@ -1,6 +1,13 @@
 Manually sets quotes, with specified name.
 
 ```javascript
+quotes.set(name, value);
+// name:  name of quote group (corpus)
+// value: array of quotes [{text, by, ref}]
+// --> quotes function
+```
+
+```javascript
 const quotes = require('extra-quotes');
 
 await quotes.load('mahatma gandhi');
@@ -29,16 +36,3 @@ quotes('success');
 //     by: 'me',
 //     ref: null } ]
 ```
-<br>
-<br>
-
-## reference
-
-```javascript
-quotes.set(name, value);
-// name:  name of quote group (corpus)
-// value: array of quotes [{text, by, ref}]
-// --> quotes function
-```
-<br>
-<br>
