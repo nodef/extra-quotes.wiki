@@ -1,6 +1,12 @@
 Deletes loaded / manually set quotes (from corpora).
 
 ```javascript
+quotes.delete(name);
+// name: name of quote group (corpus)
+// --> true, if removed
+```
+
+```javascript
 const quotes = require('extra-quotes');
 
 await quotes.load('mahatma gandhi');
@@ -34,15 +40,3 @@ quotes('success');
 //     ref:
 //      `"The Inwardness of Non-Co-operation". Quoted in Freedom's Battle: Being a Comprehensive Collection of Writings and Speeches (1922), p. 144.` } ]
 ```
-<br>
-<br>
-
-## reference
-
-```javascript
-quotes.delete(name);
-// name: name of quote group (corpus)
-// --> true, if removed
-```
-<br>
-<br>
