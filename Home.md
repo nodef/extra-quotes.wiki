@@ -87,3 +87,12 @@ quotes('', null, {filter: q => q.text.length<50});
 quotes('', null, {random: true, limit: 1});
 // -> 1 random quote
 ```
+
+## references
+- [Wikiquote](https://en.wikiquote.org/wiki/Main_Page)
+- [wikiquote - NPM](https://www.npmjs.com/package/wikiquote)
+- [popular-movie-quotes - NPM](https://www.npmjs.com/package/popular-movie-quotes)
+- [Decode &amp; back to & in JavaScript](https://stackoverflow.com/questions/3700326/decode-amp-back-to-in-javascript)
+- [How to randomize (shuffle) a JavaScript array?](https://stackoverflow.com/questions/2450954/how-to-randomize-shuffle-a-javascript-array)
+- [Test whether the actual output is a terminal or not in node.js](https://stackoverflow.com/questions/7080458/test-whether-the-actual-output-is-a-terminal-or-not-in-node-js)
+- [How to change the output color of echo in Linux](https://stackoverflow.com/questions/5947742/how-to-change-the-output-color-of-echo-in-linux)
