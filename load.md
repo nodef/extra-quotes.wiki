@@ -1,6 +1,14 @@
 Loads quotes from Wikiquote, or local (movies).
 
 ```javascript
+quotes.load([query], [options]);
+// query: query text, for Wikiquote
+// options:
+// .all: load all query results (default: true)
+// --> Promise true, when done
+```
+
+```javascript
 const quotes = require('extra-quotes');
 
 await quotes.load('mahatma gandhi');
@@ -30,17 +38,3 @@ quotes('success');
 // NOTE: by default, quote texts longer that 160 characters are ignored.
 //       to include them, try: quotes('success', null, {filter: null});
 ```
-<br>
-<br>
-
-## reference
-
-```javascript
-quotes.load([query], [options]);
-// query: query text, for Wikiquote
-// options:
-// .all: load all query results (default: true)
-// --> Promise true, when done
-```
-<br>
-<br>
